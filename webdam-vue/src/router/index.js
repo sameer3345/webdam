@@ -1,0 +1,16 @@
+import { createRouter, createWebHistory } from 'vue-router'
+import OverviewView from '../views/OverviewView.vue'
+import ActiveView from '../views/ActiveView.vue'
+import ClosedView from '../views/ClosedView.vue'
+
+const router = createRouter({
+  history: createWebHistory(),
+  routes: [
+    { path: '/',              component: OverviewView },
+    { path: '/active',        component: ActiveView },
+    { path: '/closed/:id',   component: ClosedView }
+  ]
+})
+
+export default router
+
