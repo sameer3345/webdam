@@ -1,5 +1,7 @@
 const BASE_URL = 'http://localhost:3001'
 
+///// FETCH
+
 export async function getCompositions() {
   const response = await fetch(`${BASE_URL}/compositions`)
   return response.json()
@@ -20,15 +22,6 @@ export async function getSessionById(id) {
   return response.json()
 }
 
-export async function createSession(session) {
-  const response = await fetch(`${BASE_URL}/sessions`, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify(session)
-  })
-  return response.json()
-}
-
 export async function updateSession(id, data) {
   const response = await fetch(`${BASE_URL}/sessions/${id}`, {
     method: 'PATCH',
@@ -40,5 +33,16 @@ export async function updateSession(id, data) {
 
 export async function getDapStatus() {
   const response = await fetch(`${BASE_URL}/dap/1`)
+  return response.json()
+}
+
+/////// POST
+
+export async function createSession(session) {
+  const response = await fetch(`${BASE_URL}/sessions`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(session)
+  })
   return response.json()
 }

@@ -1,0 +1,26 @@
+{
+  "hash": "2ac62c51",
+  "configHash": "f62179c6",
+  "lockfileHash": "ee814b29",
+  "browserHash": "53c4d31e",
+  "optimized": {
+    "vue-router": {
+      "src": "../../node_modules/vue-router/dist/vue-router.js",
+      "file": "vue-router.js",
+      "fileHash": "e3391421",
+      "needsInterop": false
+    },
+    "vue": {
+      "src": "../../node_modules/vue/dist/vue.runtime.esm-bundler.js",
+      "file": "vue.js",
+      "fileHash": "6f2a8681",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "vue.runtime.esm-bundler-Cg9CpxwA": {
+      "file": "vue.runtime.esm-bundler-Cg9CpxwA.js",
+      "isDynamicEntry": false
+    }
+  }
+}
