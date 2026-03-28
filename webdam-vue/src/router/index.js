@@ -6,11 +6,10 @@ import ClosedView from '../views/ClosedView.vue'
 const router = createRouter({
   history: createWebHistory(),
   routes: [
-    { path: '/',              component: OverviewView },
-    { path: '/active',        component: ActiveView },
-    { path: '/closed/:id',   component: ClosedView }
+    { path: '/',            component: OverviewView },
+    { path: '/active',      component: ActiveView },
+    { path: '/closed/:id',  component: ClosedView }
   ]
 })
 
 export default router
-
