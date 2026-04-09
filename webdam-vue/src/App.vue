@@ -1,12 +1,8 @@
 <template>
-  <nav>
-    <RouterLink to="/">Overview</RouterLink>
-    <RouterLink to="/active">Active</RouterLink>
-    <RouterLink to="/closed/102">Closed</RouterLink>
-  </nav>
-
+  <NavBar />
   <RouterView />
 </template>
 
 <script setup>
+import NavBar from './components/NavBar.vue'
 </script>
