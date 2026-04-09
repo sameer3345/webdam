@@ -1,77 +1,122 @@
 {
   "compositions": [
     {
-      "id": 1,
+      "id": "1",
       "title": "Book of Water",
       "timeline": [
-        { "measure": 1,   "label": "Intro" },
-        { "measure": 16,  "label": "A" },
-        { "measure": 40,  "label": "B" },
-        { "measure": 64,  "label": "C" },
-        { "measure": 88,  "label": "A'" },
-        { "measure": 108, "label": "Outro" },
-        { "measure": 120, "label": "" }
+        {
+          "measure": 1,
+          "label": "Intro"
+        },
+        {
+          "measure": 16,
+          "label": "A"
+        },
+        {
+          "measure": 40,
+          "label": "B"
+        },
+        {
+          "measure": 64,
+          "label": "C"
+        },
+        {
+          "measure": 88,
+          "label": "A'"
+        },
+        {
+          "measure": 108,
+          "label": "Outro"
+        },
+        {
+          "measure": 120,
+          "label": ""
+        }
       ]
     },
     {
-      "id": 2,
+      "id": "2",
       "title": "River Sketches",
       "timeline": [
-        { "measure": 1,  "label": "Part 1" },
-        { "measure": 24, "label": "Part 2" },
-        { "measure": 48, "label": "Part 3" },
-        { "measure": 64, "label": "" }
+        {
+          "measure": 1,
+          "label": "Part 1"
+        },
+        {
+          "measure": 24,
+          "label": "Part 2"
+        },
+        {
+          "measure": 48,
+          "label": "Part 3"
+        },
+        {
+          "measure": 64,
+          "label": ""
+        }
       ]
     },
     {
-      "id": 3,
+      "id": "3",
       "title": "Night Sequence",
       "timeline": [
-        { "measure": 1,  "label": "Nacht" },
-        { "measure": 32, "label": "Ochtend" },
-        { "measure": 56, "label": "" }
+        {
+          "measure": 1,
+          "label": "Nacht"
+        },
+        {
+          "measure": 32,
+          "label": "Ochtend"
+        },
+        {
+          "measure": 56,
+          "label": ""
+        }
       ]
     }
   ],
   "sessions": [
     {
-      "id": 101,
+      "id": "101",
       "compositionId": 1,
-      "title": "Session 10",
-      "date": "2026-03-19",
-      "status": "Active",
-      "host": "sameer",
-      "type": "Repetitie",
-      "location": "Zaal A",
-      "endedAt": null,
-      "recordings": [
-        { "id": 1, "label": "REC 1", "source": "Viool 1", "armed": true },
-        { "id": 2, "label": "REC 2", "source": "Viool 2", "armed": true },
-        { "id": 3, "label": "REC 3", "source": "Cello",   "armed": false },
-        { "id": 4, "label": "REC 4", "source": "",         "armed": false }
-      ]
-    },
-    {
-      "id": 102,
-      "compositionId": 1,
-      "title": "Session 09",
-      "date": "2026-03-10",
+      "title": "Session 01",
+      "date": "2026-02-10",
       "status": "Closed",
       "host": "sameer",
       "type": "Repetitie",
       "location": "Zaal A",
-      "endedAt": "2026-03-10 16:00",
+      "endedAt": "2026-02-10 15:00",
       "recordings": [
-        { "id": 1, "label": "REC 1", "source": "Viool 1", "armed": true },
-        { "id": 2, "label": "REC 2", "source": "Viool 2", "armed": true },
-        { "id": 3, "label": "REC 3", "source": "Cello",   "armed": true },
-        { "id": 4, "label": "REC 4", "source": "Piano",   "armed": false }
+        {
+          "id": 1,
+          "label": "REC 1",
+          "source": "Viool 1",
+          "armed": true
+        },
+        {
+          "id": 2,
+          "label": "REC 2",
+          "source": "Viool 2",
+          "armed": true
+        },
+        {
+          "id": 3,
+          "label": "REC 3",
+          "source": "",
+          "armed": false
+        },
+        {
+          "id": 4,
+          "label": "REC 4",
+          "source": "",
+          "armed": false
+        }
       ]
     },
     {
-      "id": 103,
+      "id": "102",
       "compositionId": 1,
-      "title": "Session 08",
+      "title": "Session 02",
       "date": "2026-02-28",
       "status": "Closed",
       "host": "sameer",
@@ -79,33 +124,73 @@
       "location": "Grote Zaal",
       "endedAt": "2026-02-28 22:00",
       "recordings": [
-        { "id": 1, "label": "REC 1", "source": "Viool 1", "armed": true },
-        { "id": 2, "label": "REC 2", "source": "",         "armed": false },
-        { "id": 3, "label": "REC 3", "source": "",         "armed": false },
-        { "id": 4, "label": "REC 4", "source": "",         "armed": false }
+        {
+          "id": 1,
+          "label": "REC 1",
+          "source": "Viool 1",
+          "armed": true
+        },
+        {
+          "id": 2,
+          "label": "REC 2",
+          "source": "Viool 2",
+          "armed": true
+        },
+        {
+          "id": 3,
+          "label": "REC 3",
+          "source": "Cello",
+          "armed": true
+        },
+        {
+          "id": 4,
+          "label": "REC 4",
+          "source": "",
+          "armed": false
+        }
       ]
     },
     {
-      "id": 201,
-      "compositionId": 2,
+      "id": "103",
+      "compositionId": 1,
       "title": "Session 03",
-      "date": "2026-03-16",
+      "date": "2026-03-10",
       "status": "Active",
-      "host": "alex",
+      "host": "sameer",
       "type": "Repetitie",
-      "location": "Studio",
+      "location": "Zaal A",
       "endedAt": null,
       "recordings": [
-        { "id": 1, "label": "REC 1", "source": "Synth", "armed": true },
-        { "id": 2, "label": "REC 2", "source": "",       "armed": false },
-        { "id": 3, "label": "REC 3", "source": "",       "armed": false },
-        { "id": 4, "label": "REC 4", "source": "",       "armed": false }
+        {
+          "id": 1,
+          "label": "REC 1",
+          "source": "Viool 1",
+          "armed": true
+        },
+        {
+          "id": 2,
+          "label": "REC 2",
+          "source": "Viool 2",
+          "armed": true
+        },
+        {
+          "id": 3,
+          "label": "REC 3",
+          "source": "Cello",
+          "armed": false
+        },
+        {
+          "id": 4,
+          "label": "REC 4",
+          "source": "",
+          "armed": false
+        }
       ]
     },
     {
-      "id": 202,
+      "id": "201",
       "compositionId": 2,
-      "title": "Session 02",
+      "title": "Session 01",
       "date": "2026-03-02",
       "status": "Closed",
       "host": "alex",
@@ -113,33 +198,73 @@
       "location": "Studio",
       "endedAt": "2026-03-02 12:00",
       "recordings": [
-        { "id": 1, "label": "REC 1", "source": "Synth", "armed": true },
-        { "id": 2, "label": "REC 2", "source": "",       "armed": false },
-        { "id": 3, "label": "REC 3", "source": "",       "armed": false },
-        { "id": 4, "label": "REC 4", "source": "",       "armed": false }
+        {
+          "id": 1,
+          "label": "REC 1",
+          "source": "Synth",
+          "armed": true
+        },
+        {
+          "id": 2,
+          "label": "REC 2",
+          "source": "",
+          "armed": false
+        },
+        {
+          "id": 3,
+          "label": "REC 3",
+          "source": "",
+          "armed": false
+        },
+        {
+          "id": 4,
+          "label": "REC 4",
+          "source": "",
+          "armed": false
+        }
       ]
     },
     {
-      "id": 301,
-      "compositionId": 3,
-      "title": "Session 04",
-      "date": "2026-03-18",
-      "status": "Closed",
-      "host": "nina",
-      "type": "Opvoering",
-      "location": "Grote Zaal",
-      "endedAt": "2026-03-18 23:00",
+      "id": "202",
+      "compositionId": 2,
+      "title": "Session 02",
+      "date": "2026-03-16",
+      "status": "Active",
+      "host": "alex",
+      "type": "Repetitie",
+      "location": "Studio",
+      "endedAt": null,
       "recordings": [
-        { "id": 1, "label": "REC 1", "source": "Gitaar", "armed": true },
-        { "id": 2, "label": "REC 2", "source": "Bas",    "armed": true },
-        { "id": 3, "label": "REC 3", "source": "",        "armed": false },
-        { "id": 4, "label": "REC 4", "source": "",        "armed": false }
+        {
+          "id": 1,
+          "label": "REC 1",
+          "source": "Synth",
+          "armed": true
+        },
+        {
+          "id": 2,
+          "label": "REC 2",
+          "source": "",
+          "armed": false
+        },
+        {
+          "id": 3,
+          "label": "REC 3",
+          "source": "",
+          "armed": false
+        },
+        {
+          "id": 4,
+          "label": "REC 4",
+          "source": "",
+          "armed": false
+        }
       ]
     },
     {
-      "id": 302,
+      "id": "301",
       "compositionId": 3,
-      "title": "Session 03",
+      "title": "Session 01",
       "date": "2026-03-11",
       "status": "Closed",
       "host": "nina",
@@ -147,11 +272,105 @@
       "location": "Studio",
       "endedAt": "2026-03-11 14:00",
       "recordings": [
-        { "id": 1, "label": "REC 1", "source": "Gitaar", "armed": true },
-        { "id": 2, "label": "REC 2", "source": "",        "armed": false },
-        { "id": 3, "label": "REC 3", "source": "",        "armed": false },
-        { "id": 4, "label": "REC 4", "source": "",        "armed": false }
+        {
+          "id": 1,
+          "label": "REC 1",
+          "source": "Gitaar",
+          "armed": true
+        },
+        {
+          "id": 2,
+          "label": "REC 2",
+          "source": "",
+          "armed": false
+        },
+        {
+          "id": 3,
+          "label": "REC 3",
+          "source": "",
+          "armed": false
+        },
+        {
+          "id": 4,
+          "label": "REC 4",
+          "source": "",
+          "armed": false
+        }
       ]
+    },
+    {
+      "id": "302",
+      "compositionId": 3,
+      "title": "Session 02",
+      "date": "2026-03-18",
+      "status": "Closed",
+      "host": "nina",
+      "type": "Opvoering",
+      "location": "Grote Zaal",
+      "endedAt": "2026-03-18 23:00",
+      "recordings": [
+        {
+          "id": 1,
+          "label": "REC 1",
+          "source": "Gitaar",
+          "armed": true
+        },
+        {
+          "id": 2,
+          "label": "REC 2",
+          "source": "Bas",
+          "armed": true
+        },
+        {
+          "id": 3,
+          "label": "REC 3",
+          "source": "",
+          "armed": false
+        },
+        {
+          "id": 4,
+          "label": "REC 4",
+          "source": "",
+          "armed": false
+        }
+      ]
+    },
+    {
+      "compositionId": 1,
+      "title": "Session 04",
+      "date": "2026-03-28",
+      "status": "Active",
+      "host": "sameer",
+      "type": "Rehearsal",
+      "location": "Amsterdam, Studio X",
+      "endedAt": null,
+      "recordings": [
+        {
+          "id": 1,
+          "label": "REC 1",
+          "source": "",
+          "armed": false
+        },
+        {
+          "id": 2,
+          "label": "REC 2",
+          "source": "",
+          "armed": false
+        },
+        {
+          "id": 3,
+          "label": "REC 3",
+          "source": "",
+          "armed": false
+        },
+        {
+          "id": 4,
+          "label": "REC 4",
+          "source": "",
+          "armed": false
+        }
+      ],
+      "id": "pjs2PhiC2xs"
     }
   ],
   "dap": {
@@ -169,15 +388,16 @@
   },
   "recordingBatches": [
     {
-      "id": 1,
+      "id": "1",
       "time": "14:02:11",
-      "sessionTitle": "Session 09",
+      "sessionTitle": "Session 02",
       "compositionTitle": "Book of Water",
-      "type": "Repetitie",
+      "type": "Opvoering",
       "fromMeasure": 12,
       "toMeasure": 34,
       "tracks": 3,
       "trackNames": "Viool 1, Viool 2, Cello"
     }
-  ]
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
