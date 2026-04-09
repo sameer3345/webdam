@@ -5,6 +5,14 @@ const BASE_URL = 'http://localhost:3001'
 // en wordt persistent opgeslagen in db.json
 // ─────────────────────────────────────────────────────────────
 
+// ─── Users ────────────────────────────────────────────────────
+// POST/PATCH /users is buiten scope (versie 2 — gebruikersbeheer)
+
+export async function getUsers() {
+  const response = await fetch(`${BASE_URL}/users`)
+  return response.json()
+}
+
 // ─── Compositions ─────────────────────────────────────────────
 // POST /compositions is buiten scope (versie 2 — alleen Michel)
 
