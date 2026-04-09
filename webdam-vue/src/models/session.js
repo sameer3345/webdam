@@ -1,18 +1,18 @@
-export function createSessionModel({ compositionId, host, location, type, existingSessions }) {
+export function createSessionModel({ versionId, compositionId, host, location, type, midiFileId, existingSessions }) {
 
+  if (!versionId)     throw new Error('versionId is required')
   if (!compositionId) throw new Error('compositionId is required')
   if (!host)          throw new Error('host is required')
   if (!location)      throw new Error('location is required')
   if (!type)          throw new Error('type is required')
 
-  const count = existingSessions.filter(s => s.compositionId === compositionId).length
-  const sessionNumber = String(count + 1).padStart(2, '0')
-  const title = `Session ${sessionNumber}`
-
-  // Datum automatisch op vandaag
+  // eslint-disable-next-line eqeqeq
+  const count = existingSessions.filter(s => s.versionId == versionId).length
+  const title = `Session ${String(count + 1).padStart(2, '0')}`
   const date = new Date().toISOString().split('T')[0]
 
   return {
+    versionId,
     compositionId,
     title,
     date,
@@ -20,6 +20,7 @@ export function createSessionModel({ compositionId, host, location, type, existi
     host,
     type,
     location,
+    midiFileId: midiFileId ?? null,
     endedAt: null,
     recordings: [
       { id: 1, label: 'REC 1', source: '', armed: false },
