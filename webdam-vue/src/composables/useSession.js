@@ -14,8 +14,11 @@
 import { ref } from 'vue'
 import { getSessions, createSession } from '../services/api.js'
 import { createSessionModel } from '../models/session.js'
+import { useUser } from './useUser.js'
 
 export function useSession() {
+
+  const { currentUser } = useUser()
 
   // Reactieve lijst van alle sessies
   const sessions = ref([])
@@ -25,17 +28,20 @@ export function useSession() {
     sessions.value = await getSessions()
   }
 
-    async function addSession({ compositionId, host, location, type }) {
+  // Voeg nieuwe sessie toe via model + service
+  async function addSession({ versionId, compositionId, location, type, midiFileId }) {
     const session = createSessionModel({
-        compositionId,
-        host,
-        location,
-        type,
-        existingSessions: sessions.value
+      versionId,
+      compositionId,
+      host:             currentUser.value.username,
+      location,
+      type,
+      midiFileId:       midiFileId ?? null,
+      existingSessions: sessions.value
     })
     await createSession(session)
     await loadSessions()
-    }
+  }
 
   return { sessions, loadSessions, addSession }
 }
