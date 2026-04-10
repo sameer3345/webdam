@@ -1,6 +1,6 @@
 <template>
   <nav class="navbar">
-    <div class="navbar-brand">WEBDAM</div>
+    <div class="navbar-brand" @click="router.push('/')" style="cursor:pointer;">WEBDAM</div>
 
     <div v-if="activeSession" class="session-pill" @click="goToActive">
       <span class="dot active"></span>
@@ -10,8 +10,9 @@
       <span class="dot inactive"></span>
       Geen actieve sessie
     </div>
+
     <div class="user-pill">
-    Logged in as: sameer
+      Logged in as: {{ currentUser.username }}
     </div>
   </nav>
 </template>
@@ -20,14 +21,19 @@
 import { computed } from 'vue'
 import { useRouter } from 'vue-router'
 import { useSession } from '../composables/useSession.js'
+import { useUser } from '../composables/useUser.js'
 
 const router = useRouter()
 const { sessions, loadSessions } = useSession()
+const { currentUser } = useUser()
 
 loadSessions()
 
+// Alleen de actieve sessie van de ingelogde gebruiker tonen
 const activeSession = computed(() =>
-  sessions.value.find(s => s.status === 'Active') ?? null
+  sessions.value.find(
+    s => s.status === 'Active' && s.host === currentUser.value.username
+  ) ?? null
 )
 
 function goToActive() {
@@ -39,6 +45,7 @@ function goToActive() {
 .navbar {
   display: flex;
   align-items: center;
+  gap: 8px;
   padding: 0 24px;
   height: 52px;
   border-bottom: 2px solid #333;
@@ -84,4 +91,3 @@ function goToActive() {
   padding: 6px 14px;
 }
 </style>
-
