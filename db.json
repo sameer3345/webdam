@@ -398,6 +398,45 @@
         }
       ],
       "id": "jL0zxuJxjBQ"
+    },
+    {
+      "versionId": "11",
+      "compositionId": "1",
+      "title": "Session 03",
+      "date": "2026-04-10",
+      "status": "Closed",
+      "host": "sameer",
+      "type": "Repetitie",
+      "location": "dd",
+      "midiFileId": 111,
+      "endedAt": "2026-04-10 00:56",
+      "recordings": [
+        {
+          "id": 1,
+          "label": "REC 1",
+          "source": "",
+          "armed": false
+        },
+        {
+          "id": 2,
+          "label": "REC 2",
+          "source": "",
+          "armed": false
+        },
+        {
+          "id": 3,
+          "label": "REC 3",
+          "source": "",
+          "armed": false
+        },
+        {
+          "id": 4,
+          "label": "REC 4",
+          "source": "",
+          "armed": false
+        }
+      ],
+      "id": "o-VuzA30gZg"
     }
   ],
   "recordingBatches": [
@@ -559,6 +598,111 @@
         }
       ],
       "id": "7Bh4plEWRfs"
+    },
+    {
+      "sessionId": "o-VuzA30gZg",
+      "time": "02:49:31",
+      "fromMeasure": 55,
+      "toMeasure": 61,
+      "entries": [
+        {
+          "id": 1,
+          "channel": "REC 1",
+          "source": "Violin 2"
+        },
+        {
+          "id": 2,
+          "channel": "REC 2",
+          "source": "Bass 5"
+        }
+      ],
+      "id": "ESyCFDPOUMw"
+    },
+    {
+      "sessionId": "o-VuzA30gZg",
+      "time": "02:49:57",
+      "fromMeasure": 61,
+      "toMeasure": 73,
+      "entries": [
+        {
+          "id": 1,
+          "channel": "REC 1",
+          "source": "Violin 2"
+        },
+        {
+          "id": 2,
+          "channel": "REC 2",
+          "source": "Bass 5"
+        }
+      ],
+      "id": "akqDXDLhGEo"
+    },
+    {
+      "sessionId": "o-VuzA30gZg",
+      "time": "02:50:07",
+      "fromMeasure": 73,
+      "toMeasure": 78,
+      "entries": [
+        {
+          "id": 1,
+          "channel": "REC 1",
+          "source": "Violin 2"
+        },
+        {
+          "id": 2,
+          "channel": "REC 2",
+          "source": "Bass 5"
+        }
+      ],
+      "id": "T5wwEdaXfqQ"
+    },
+    {
+      "sessionId": "o-VuzA30gZg",
+      "time": "02:50:38",
+      "fromMeasure": 78,
+      "toMeasure": 87,
+      "entries": [
+        {
+          "id": 1,
+          "channel": "REC 1",
+          "source": "Violin 2"
+        },
+        {
+          "id": 2,
+          "channel": "REC 2",
+          "source": "Bass 5"
+        },
+        {
+          "id": 3,
+          "channel": "REC 3",
+          "source": "Zang 1 "
+        }
+      ],
+      "id": "9G-nw4-oQKg"
+    },
+    {
+      "sessionId": "o-VuzA30gZg",
+      "time": "02:50:48",
+      "fromMeasure": 87,
+      "toMeasure": 88,
+      "entries": [
+        {
+          "id": 1,
+          "channel": "REC 1",
+          "source": "Violin 2"
+        },
+        {
+          "id": 2,
+          "channel": "REC 2",
+          "source": "Bass 5"
+        },
+        {
+          "id": 3,
+          "channel": "REC 3",
+          "source": "Zang 1 "
+        }
+      ],
+      "id": "sMS7rrTw2hg"
     }
   ],
   "users": [

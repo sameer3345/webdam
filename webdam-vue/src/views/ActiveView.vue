@@ -8,6 +8,12 @@
     <!-- Header -->
     <div style="display:flex;justify-content:space-between;align-items:flex-start;">
       <div>
+        <button
+          @click="router.push('/composition/' + session.compositionId)"
+          style="margin-bottom:8px;font-size:12px;"
+        >
+          ← Terug naar compositie
+        </button>
         <div style="font-size:18px;font-weight:700;margin-bottom:4px;">{{ session.title }}</div>
         <div style="font-size:13px;color:#555;">
           {{ session.type }} · {{ session.location }} · {{ session.date }} · Host: {{ session.host }}
@@ -87,7 +93,7 @@
           Geen opnames in deze sessie
         </div>
         <div
-          v-for="batch in batches"
+          v-for="batch in [...batches].reverse()"
           :key="batch.id"
           style="padding:10px 14px;border-bottom:1px solid #eee;"
         >
@@ -321,7 +327,7 @@ async function simulateDapCommand(command) {
   if (command === 'start') {
     dap.value.status = 'running'
     if (dap.value.recordingEnabled && !dap.value.isRecording) {
-      dap.value.isRecording          = true
+      dap.value.isRecording           = true
       dap.value.recordingStartMeasure = dap.value.currentMeasure
     }
   }
@@ -435,6 +441,6 @@ async function handleEndSession() {
   await updateSession(session.value.id, { status: 'Closed', endedAt })
   stopMeasureTick()
   stopVU()
-  router.push('/')
+  router.push('/composition/' + session.value.compositionId)
 }
 </script>
