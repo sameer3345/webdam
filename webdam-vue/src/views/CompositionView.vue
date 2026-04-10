@@ -82,10 +82,10 @@
       <div style="border:2px solid #333;background:white;padding:20px;">
         <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;">
           <h2 style="font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:#555;">Versions</h2>
-          <button @click="showVersionModal = true">New Version</button>
+          <button v-if="canCreateComposition()" @click="showVersionModal = true">New Version</button>
         </div>
         <div
-          v-for="version in versions"
+          v-for="version in sortedVersions"
           :key="version.id"
           style="border:2px solid #ccc;padding:12px;margin-bottom:8px;cursor:pointer;"
           :style="version.id == selectedVersionId ? 'border-color:#333;background:#f0f0f0;' : ''"
@@ -315,7 +315,7 @@ import { useUser } from '../composables/useUser.js'
 const route  = useRoute()
 const router = useRouter()
 
-const { currentUser, canEnterSession, canCreateSession } = useUser()
+const { currentUser, canEnterSession, canCreateSession, canCreateComposition } = useUser()
 const { versions, loadVersions, addVersion } = useVersion()
 const { sessions: allSessions, loadSessions, addSession } = useSession()
 
@@ -337,7 +337,7 @@ onMounted(async () => {
   await loadSessions()
 
   if (versions.value.length > 0) {
-    await selectVersion(versions.value[0].id)
+    await selectVersion(sortedVersions.value[0].id)
   }
 })
 
@@ -377,6 +377,10 @@ const selectedVersion = computed(() =>
   versions.value.find(v => v.id == selectedVersionId.value) ?? null
 )
 
+const sortedVersions = computed(() =>
+  [...versions.value].sort((a, b) => new Date(b.createdAt) - new Date(a.createdAt))
+)
+
 function sessionsForVersion(versionId) {
   // eslint-disable-next-line eqeqeq
   return allSessions.value.filter(s => s.versionId == versionId)
@@ -384,7 +388,13 @@ function sessionsForVersion(versionId) {
 
 const selectedSessions = computed(() =>
   sessionsForVersion(selectedVersionId.value)
-    .sort((a, b) => new Date(b.date) - new Date(a.date))
+    .sort((a, b) => {
+      const dateDiff = new Date(b.date) - new Date(a.date)
+      if (dateDiff !== 0) return dateDiff
+      if (!a.endedAt) return -1
+      if (!b.endedAt) return 1
+      return new Date(b.endedAt) - new Date(a.endedAt)
+    })
 )
 
 function midiFilename(midiFileId) {
@@ -404,7 +414,6 @@ async function toggleExpand(sessionId) {
   }
   expandedSessionId.value = sessionId
 
-  // Batches zijn al geladen door selectVersion, maar als fallback:
   if (!batchCache.value[sessionId]) {
     loadingBatchesFor.value = sessionId
     try {
