@@ -162,6 +162,14 @@
           "label": ""
         }
       ]
+    },
+    {
+      "compositionId": 1,
+      "label": "v4 - mei revisie",
+      "createdAt": "2026-04-10",
+      "midiFiles": [],
+      "timeline": [],
+      "id": "M2cRsHCfSXg"
     }
   ],
   "sessions": [
@@ -361,7 +369,8 @@
       ]
     },
     {
-      "versionId": "11",
+      "id": "jL0zxuJxjBQ",
+      "versionId": 11,
       "compositionId": 1,
       "title": "Session 02",
       "date": "2026-04-09",
@@ -396,12 +405,12 @@
           "source": "",
           "armed": false
         }
-      ],
-      "id": "jL0zxuJxjBQ"
+      ]
     },
     {
-      "versionId": "11",
-      "compositionId": "1",
+      "id": "o-VuzA30gZg",
+      "versionId": 11,
+      "compositionId": 1,
       "title": "Session 03",
       "date": "2026-04-10",
       "status": "Closed",
@@ -435,8 +444,85 @@
           "source": "",
           "armed": false
         }
+      ]
+    },
+    {
+      "id": "i_MwFXQCez8",
+      "versionId": 11,
+      "compositionId": 1,
+      "title": "Session 04",
+      "date": "2026-04-10",
+      "status": "Active",
+      "host": "sameer",
+      "type": "Repetitie",
+      "location": "Amare",
+      "midiFileId": 111,
+      "endedAt": null,
+      "recordings": [
+        {
+          "id": 1,
+          "label": "REC 1",
+          "source": "",
+          "armed": false
+        },
+        {
+          "id": 2,
+          "label": "REC 2",
+          "source": "",
+          "armed": false
+        },
+        {
+          "id": 3,
+          "label": "REC 3",
+          "source": "",
+          "armed": false
+        },
+        {
+          "id": 4,
+          "label": "REC 4",
+          "source": "",
+          "armed": false
+        }
+      ]
+    },
+    {
+      "versionId": "M2cRsHCfSXg",
+      "compositionId": "1",
+      "title": "Session 01",
+      "date": "2026-04-10",
+      "status": "Active",
+      "host": "michel",
+      "type": "Repetitie",
+      "location": "Amare",
+      "midiFileId": null,
+      "endedAt": null,
+      "recordings": [
+        {
+          "id": 1,
+          "label": "REC 1",
+          "source": "",
+          "armed": false
+        },
+        {
+          "id": 2,
+          "label": "REC 2",
+          "source": "",
+          "armed": false
+        },
+        {
+          "id": 3,
+          "label": "REC 3",
+          "source": "",
+          "armed": false
+        },
+        {
+          "id": 4,
+          "label": "REC 4",
+          "source": "",
+          "armed": false
+        }
       ],
-      "id": "o-VuzA30gZg"
+      "id": "X5gO5B0Sabg"
     }
   ],
   "recordingBatches": [
@@ -484,6 +570,7 @@
       ]
     },
     {
+      "id": "mIjsvPFI9Ug",
       "sessionId": "jL0zxuJxjBQ",
       "time": "01:10:09",
       "fromMeasure": 45,
@@ -509,10 +596,10 @@
           "channel": "REC 4",
           "source": "D"
         }
-      ],
-      "id": "mIjsvPFI9Ug"
+      ]
     },
     {
+      "id": "HqyZrcsgxb8",
       "sessionId": "jL0zxuJxjBQ",
       "time": "01:10:22",
       "fromMeasure": 46,
@@ -538,10 +625,10 @@
           "channel": "REC 4",
           "source": "D"
         }
-      ],
-      "id": "HqyZrcsgxb8"
+      ]
     },
     {
+      "id": "bc23UhN2los",
       "sessionId": "jL0zxuJxjBQ",
       "time": "01:10:43",
       "fromMeasure": 51,
@@ -567,10 +654,10 @@
           "channel": "REC 4",
           "source": "D"
         }
-      ],
-      "id": "bc23UhN2los"
+      ]
     },
     {
+      "id": "7Bh4plEWRfs",
       "sessionId": "jL0zxuJxjBQ",
       "time": "01:11:26",
       "fromMeasure": 58,
@@ -596,10 +683,10 @@
           "channel": "REC 4",
           "source": "D"
         }
-      ],
-      "id": "7Bh4plEWRfs"
+      ]
     },
     {
+      "id": "ESyCFDPOUMw",
       "sessionId": "o-VuzA30gZg",
       "time": "02:49:31",
       "fromMeasure": 55,
@@ -615,10 +702,10 @@
           "channel": "REC 2",
           "source": "Bass 5"
         }
-      ],
-      "id": "ESyCFDPOUMw"
+      ]
     },
     {
+      "id": "akqDXDLhGEo",
       "sessionId": "o-VuzA30gZg",
       "time": "02:49:57",
       "fromMeasure": 61,
@@ -634,10 +721,10 @@
           "channel": "REC 2",
           "source": "Bass 5"
         }
-      ],
-      "id": "akqDXDLhGEo"
+      ]
     },
     {
+      "id": "T5wwEdaXfqQ",
       "sessionId": "o-VuzA30gZg",
       "time": "02:50:07",
       "fromMeasure": 73,
@@ -653,10 +740,10 @@
           "channel": "REC 2",
           "source": "Bass 5"
         }
-      ],
-      "id": "T5wwEdaXfqQ"
+      ]
     },
     {
+      "id": "9G-nw4-oQKg",
       "sessionId": "o-VuzA30gZg",
       "time": "02:50:38",
       "fromMeasure": 78,
@@ -675,12 +762,12 @@
         {
           "id": 3,
           "channel": "REC 3",
-          "source": "Zang 1 "
+          "source": "Zang 1"
         }
-      ],
-      "id": "9G-nw4-oQKg"
+      ]
     },
     {
+      "id": "sMS7rrTw2hg",
       "sessionId": "o-VuzA30gZg",
       "time": "02:50:48",
       "fromMeasure": 87,
@@ -699,10 +786,9 @@
         {
           "id": 3,
           "channel": "REC 3",
-          "source": "Zang 1 "
+          "source": "Zang 1"
         }
-      ],
-      "id": "sMS7rrTw2hg"
+      ]
     }
   ],
   "users": [

@@ -11,8 +11,8 @@
       Geen actieve sessie
     </div>
 
-    <div class="user-pill">
-      Logged in as: {{ currentUser.username }}
+    <div class="user-pill" @click="router.push('/login')" style="cursor:pointer;">
+      {{ currentUser.username }} · {{ currentUser.role }} ↗
     </div>
   </nav>
 </template>
