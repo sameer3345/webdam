@@ -1,21 +1,21 @@
 {
   "compositions": [
     {
-      "id": 1,
+      "id": "1",
       "title": "Book of Water"
     },
     {
-      "id": 2,
+      "id": "2",
       "title": "River Sketches"
     },
     {
-      "id": 3,
+      "id": "3",
       "title": "Night Sequence"
     }
   ],
   "versions": [
     {
-      "id": 11,
+      "id": "11",
       "compositionId": 1,
       "label": "v3 — april revisie",
       "createdAt": "2026-04-01",
@@ -63,7 +63,7 @@
       ]
     },
     {
-      "id": 12,
+      "id": "12",
       "compositionId": 1,
       "label": "v2 — maart versie",
       "createdAt": "2026-03-01",
@@ -106,7 +106,7 @@
       ]
     },
     {
-      "id": 21,
+      "id": "21",
       "compositionId": 2,
       "label": "v1 — initieel",
       "createdAt": "2026-03-01",
@@ -137,7 +137,7 @@
       ]
     },
     {
-      "id": 31,
+      "id": "31",
       "compositionId": 3,
       "label": "v1 — initieel",
       "createdAt": "2026-03-11",
@@ -166,17 +166,17 @@
   ],
   "sessions": [
     {
-      "id": 101,
+      "id": "101",
       "versionId": 11,
       "compositionId": 1,
       "title": "Session 01",
       "date": "2026-03-19",
-      "status": "Active",
+      "status": "Closed",
       "host": "sameer",
       "type": "Repetitie",
       "location": "Zaal A",
       "midiFileId": 111,
-      "endedAt": null,
+      "endedAt": "2026-04-09 22:17",
       "recordings": [
         {
           "id": 1,
@@ -205,7 +205,7 @@
       ]
     },
     {
-      "id": 102,
+      "id": "102",
       "versionId": 12,
       "compositionId": 1,
       "title": "Session 01",
@@ -244,7 +244,7 @@
       ]
     },
     {
-      "id": 103,
+      "id": "103",
       "versionId": 12,
       "compositionId": 1,
       "title": "Session 02",
@@ -283,7 +283,7 @@
       ]
     },
     {
-      "id": 201,
+      "id": "201",
       "versionId": 21,
       "compositionId": 2,
       "title": "Session 01",
@@ -322,7 +322,7 @@
       ]
     },
     {
-      "id": 301,
+      "id": "301",
       "versionId": 31,
       "compositionId": 3,
       "title": "Session 01",
@@ -359,11 +359,50 @@
           "armed": false
         }
       ]
+    },
+    {
+      "versionId": "11",
+      "compositionId": 1,
+      "title": "Session 02",
+      "date": "2026-04-09",
+      "status": "Closed",
+      "host": "sameer",
+      "type": "Repetitie",
+      "location": "hahaha",
+      "midiFileId": 111,
+      "endedAt": "2026-04-09 23:11",
+      "recordings": [
+        {
+          "id": 1,
+          "label": "REC 1",
+          "source": "",
+          "armed": false
+        },
+        {
+          "id": 2,
+          "label": "REC 2",
+          "source": "",
+          "armed": false
+        },
+        {
+          "id": 3,
+          "label": "REC 3",
+          "source": "",
+          "armed": false
+        },
+        {
+          "id": 4,
+          "label": "REC 4",
+          "source": "",
+          "armed": false
+        }
+      ],
+      "id": "jL0zxuJxjBQ"
     }
   ],
   "recordingBatches": [
     {
-      "id": 1,
+      "id": "1",
       "sessionId": 102,
       "time": "15:30:00",
       "fromMeasure": 12,
@@ -387,7 +426,7 @@
       ]
     },
     {
-      "id": 2,
+      "id": "2",
       "sessionId": 102,
       "time": "15:45:00",
       "fromMeasure": 40,
@@ -404,23 +443,140 @@
           "source": "Viool 2"
         }
       ]
+    },
+    {
+      "sessionId": "jL0zxuJxjBQ",
+      "time": "01:10:09",
+      "fromMeasure": 45,
+      "toMeasure": 46,
+      "entries": [
+        {
+          "id": 1,
+          "channel": "REC 1",
+          "source": "XXX"
+        },
+        {
+          "id": 2,
+          "channel": "REC 2",
+          "source": "CCC"
+        },
+        {
+          "id": 3,
+          "channel": "REC 3",
+          "source": "GG"
+        },
+        {
+          "id": 4,
+          "channel": "REC 4",
+          "source": "D"
+        }
+      ],
+      "id": "mIjsvPFI9Ug"
+    },
+    {
+      "sessionId": "jL0zxuJxjBQ",
+      "time": "01:10:22",
+      "fromMeasure": 46,
+      "toMeasure": 51,
+      "entries": [
+        {
+          "id": 1,
+          "channel": "REC 1",
+          "source": "XXX"
+        },
+        {
+          "id": 2,
+          "channel": "REC 2",
+          "source": "CCC"
+        },
+        {
+          "id": 3,
+          "channel": "REC 3",
+          "source": "GG"
+        },
+        {
+          "id": 4,
+          "channel": "REC 4",
+          "source": "D"
+        }
+      ],
+      "id": "HqyZrcsgxb8"
+    },
+    {
+      "sessionId": "jL0zxuJxjBQ",
+      "time": "01:10:43",
+      "fromMeasure": 51,
+      "toMeasure": 58,
+      "entries": [
+        {
+          "id": 1,
+          "channel": "REC 1",
+          "source": "XXX"
+        },
+        {
+          "id": 2,
+          "channel": "REC 2",
+          "source": "CCC"
+        },
+        {
+          "id": 3,
+          "channel": "REC 3",
+          "source": "GG"
+        },
+        {
+          "id": 4,
+          "channel": "REC 4",
+          "source": "D"
+        }
+      ],
+      "id": "bc23UhN2los"
+    },
+    {
+      "sessionId": "jL0zxuJxjBQ",
+      "time": "01:11:26",
+      "fromMeasure": 58,
+      "toMeasure": 69,
+      "entries": [
+        {
+          "id": 1,
+          "channel": "REC 1",
+          "source": "XXX"
+        },
+        {
+          "id": 2,
+          "channel": "REC 2",
+          "source": "CCC"
+        },
+        {
+          "id": 3,
+          "channel": "REC 3",
+          "source": "GG"
+        },
+        {
+          "id": 4,
+          "channel": "REC 4",
+          "source": "D"
+        }
+      ],
+      "id": "7Bh4plEWRfs"
     }
   ],
   "users": [
     {
-      "id": 1,
+      "id": "1",
       "username": "michel",
       "role": "admin"
     },
     {
-      "id": 2,
+      "id": "2",
       "username": "sameer",
       "role": "monitor"
     },
     {
-      "id": 3,
+      "id": "3",
       "username": "alex",
       "role": "monitor"
     }
-  ]
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
