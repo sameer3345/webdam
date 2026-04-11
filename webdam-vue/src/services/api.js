@@ -100,6 +100,15 @@ export async function deleteRecordingBatch(id) {
   return response.json()
 }
 
+export async function createComposition(composition) {
+  const response = await fetch(`${BASE_URL}/compositions`, {
+    method:  'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body:    JSON.stringify(composition)
+  })
+  return response.json()
+}
+
 // ─────────────────────────────────────────────────────────────
 // MOCK DATA — onderstaande waarden worden NIET opgeslagen
 // Ze leven alleen in de frontend state tijdens een sessie
