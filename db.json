@@ -1,8 +1,21 @@
 {
   "compositions": [
-    { "id": "1", "title": "Book of Water" },
-    { "id": "2", "title": "River Sketches" },
-    { "id": "3", "title": "Night Sequence" }
+    {
+      "id": "1",
+      "title": "Book of Water"
+    },
+    {
+      "id": "2",
+      "title": "River Sketches"
+    },
+    {
+      "id": "3",
+      "title": "Night Sequence"
+    },
+    {
+      "title": "Theory Of Flames",
+      "id": "wOPFNbIWWAE"
+    }
   ],
   "versions": [
     {
@@ -13,17 +26,46 @@
       "label": "v3 — april revisie",
       "createdAt": "2026-04-01",
       "midiFiles": [
-        { "id": 111, "filename": "bow_v3_final.mid", "uploadedAt": "2026-04-01" },
-        { "id": 112, "filename": "bow_v3_alt_outro.mid", "uploadedAt": "2026-04-02" }
+        {
+          "id": 111,
+          "filename": "bow_v3_final.mid",
+          "uploadedAt": "2026-04-01"
+        },
+        {
+          "id": 112,
+          "filename": "bow_v3_alt_outro.mid",
+          "uploadedAt": "2026-04-02"
+        }
       ],
       "timeline": [
-        { "measure": 1, "label": "Intro" },
-        { "measure": 16, "label": "A" },
-        { "measure": 40, "label": "B" },
-        { "measure": 64, "label": "C" },
-        { "measure": 88, "label": "A'" },
-        { "measure": 108, "label": "Outro" },
-        { "measure": 120, "label": "" }
+        {
+          "measure": 1,
+          "label": "Intro"
+        },
+        {
+          "measure": 16,
+          "label": "A"
+        },
+        {
+          "measure": 40,
+          "label": "B"
+        },
+        {
+          "measure": 64,
+          "label": "C"
+        },
+        {
+          "measure": 88,
+          "label": "A'"
+        },
+        {
+          "measure": 108,
+          "label": "Outro"
+        },
+        {
+          "measure": 120,
+          "label": ""
+        }
       ]
     },
     {
@@ -34,16 +76,41 @@
       "label": "v2 — maart versie",
       "createdAt": "2026-03-01",
       "midiFiles": [
-        { "id": 121, "filename": "bow_v2.mid", "uploadedAt": "2026-03-01" }
+        {
+          "id": 121,
+          "filename": "bow_v2.mid",
+          "uploadedAt": "2026-03-01"
+        }
       ],
       "timeline": [
-        { "measure": 1, "label": "Intro" },
-        { "measure": 16, "label": "A" },
-        { "measure": 40, "label": "B" },
-        { "measure": 64, "label": "C" },
-        { "measure": 88, "label": "A'" },
-        { "measure": 108, "label": "Outro" },
-        { "measure": 120, "label": "" }
+        {
+          "measure": 1,
+          "label": "Intro"
+        },
+        {
+          "measure": 16,
+          "label": "A"
+        },
+        {
+          "measure": 40,
+          "label": "B"
+        },
+        {
+          "measure": 64,
+          "label": "C"
+        },
+        {
+          "measure": 88,
+          "label": "A'"
+        },
+        {
+          "measure": 108,
+          "label": "Outro"
+        },
+        {
+          "measure": 120,
+          "label": ""
+        }
       ]
     },
     {
@@ -54,13 +121,29 @@
       "label": "v1 — initieel",
       "createdAt": "2026-03-01",
       "midiFiles": [
-        { "id": 211, "filename": "river_v1.mid", "uploadedAt": "2026-03-01" }
+        {
+          "id": 211,
+          "filename": "river_v1.mid",
+          "uploadedAt": "2026-03-01"
+        }
       ],
       "timeline": [
-        { "measure": 1, "label": "Part 1" },
-        { "measure": 24, "label": "Part 2" },
-        { "measure": 48, "label": "Part 3" },
-        { "measure": 64, "label": "" }
+        {
+          "measure": 1,
+          "label": "Part 1"
+        },
+        {
+          "measure": 24,
+          "label": "Part 2"
+        },
+        {
+          "measure": 48,
+          "label": "Part 3"
+        },
+        {
+          "measure": 64,
+          "label": ""
+        }
       ]
     },
     {
@@ -71,12 +154,25 @@
       "label": "v1 — initieel",
       "createdAt": "2026-03-11",
       "midiFiles": [
-        { "id": 311, "filename": "night_v1.mid", "uploadedAt": "2026-03-11" }
+        {
+          "id": 311,
+          "filename": "night_v1.mid",
+          "uploadedAt": "2026-03-11"
+        }
       ],
       "timeline": [
-        { "measure": 1, "label": "Nacht" },
-        { "measure": 32, "label": "Ochtend" },
-        { "measure": 56, "label": "" }
+        {
+          "measure": 1,
+          "label": "Nacht"
+        },
+        {
+          "measure": 32,
+          "label": "Ochtend"
+        },
+        {
+          "measure": 56,
+          "label": ""
+        }
       ]
     }
   ],
@@ -95,10 +191,30 @@
       "midiFileId": 111,
       "endedAt": "2026-04-09 22:17",
       "recordings": [
-        { "id": 1, "label": "REC 1", "source": "Viool 1", "armed": true },
-        { "id": 2, "label": "REC 2", "source": "Viool 2", "armed": true },
-        { "id": 3, "label": "REC 3", "source": "Cello", "armed": false },
-        { "id": 4, "label": "REC 4", "source": "", "armed": false }
+        {
+          "id": 1,
+          "label": "REC 1",
+          "source": "Viool 1",
+          "armed": true
+        },
+        {
+          "id": 2,
+          "label": "REC 2",
+          "source": "Viool 2",
+          "armed": true
+        },
+        {
+          "id": 3,
+          "label": "REC 3",
+          "source": "Cello",
+          "armed": false
+        },
+        {
+          "id": 4,
+          "label": "REC 4",
+          "source": "",
+          "armed": false
+        }
       ]
     },
     {
@@ -115,10 +231,30 @@
       "midiFileId": 121,
       "endedAt": "2026-03-10 16:00",
       "recordings": [
-        { "id": 1, "label": "REC 1", "source": "Viool 1", "armed": true },
-        { "id": 2, "label": "REC 2", "source": "Viool 2", "armed": true },
-        { "id": 3, "label": "REC 3", "source": "Cello", "armed": true },
-        { "id": 4, "label": "REC 4", "source": "Piano", "armed": false }
+        {
+          "id": 1,
+          "label": "REC 1",
+          "source": "Viool 1",
+          "armed": true
+        },
+        {
+          "id": 2,
+          "label": "REC 2",
+          "source": "Viool 2",
+          "armed": true
+        },
+        {
+          "id": 3,
+          "label": "REC 3",
+          "source": "Cello",
+          "armed": true
+        },
+        {
+          "id": 4,
+          "label": "REC 4",
+          "source": "Piano",
+          "armed": false
+        }
       ]
     },
     {
@@ -135,10 +271,30 @@
       "midiFileId": 121,
       "endedAt": "2026-02-28 22:00",
       "recordings": [
-        { "id": 1, "label": "REC 1", "source": "Viool 1", "armed": true },
-        { "id": 2, "label": "REC 2", "source": "", "armed": false },
-        { "id": 3, "label": "REC 3", "source": "", "armed": false },
-        { "id": 4, "label": "REC 4", "source": "", "armed": false }
+        {
+          "id": 1,
+          "label": "REC 1",
+          "source": "Viool 1",
+          "armed": true
+        },
+        {
+          "id": 2,
+          "label": "REC 2",
+          "source": "",
+          "armed": false
+        },
+        {
+          "id": 3,
+          "label": "REC 3",
+          "source": "",
+          "armed": false
+        },
+        {
+          "id": 4,
+          "label": "REC 4",
+          "source": "",
+          "armed": false
+        }
       ]
     },
     {
@@ -155,10 +311,30 @@
       "midiFileId": 211,
       "endedAt": null,
       "recordings": [
-        { "id": 1, "label": "REC 1", "source": "Synth", "armed": true },
-        { "id": 2, "label": "REC 2", "source": "", "armed": false },
-        { "id": 3, "label": "REC 3", "source": "", "armed": false },
-        { "id": 4, "label": "REC 4", "source": "", "armed": false }
+        {
+          "id": 1,
+          "label": "REC 1",
+          "source": "Synth",
+          "armed": true
+        },
+        {
+          "id": 2,
+          "label": "REC 2",
+          "source": "",
+          "armed": false
+        },
+        {
+          "id": 3,
+          "label": "REC 3",
+          "source": "",
+          "armed": false
+        },
+        {
+          "id": 4,
+          "label": "REC 4",
+          "source": "",
+          "armed": false
+        }
       ]
     },
     {
@@ -175,10 +351,30 @@
       "midiFileId": 311,
       "endedAt": "2026-03-18 23:00",
       "recordings": [
-        { "id": 1, "label": "REC 1", "source": "Gitaar", "armed": true },
-        { "id": 2, "label": "REC 2", "source": "Bas", "armed": true },
-        { "id": 3, "label": "REC 3", "source": "", "armed": false },
-        { "id": 4, "label": "REC 4", "source": "", "armed": false }
+        {
+          "id": 1,
+          "label": "REC 1",
+          "source": "Gitaar",
+          "armed": true
+        },
+        {
+          "id": 2,
+          "label": "REC 2",
+          "source": "Bas",
+          "armed": true
+        },
+        {
+          "id": 3,
+          "label": "REC 3",
+          "source": "",
+          "armed": false
+        },
+        {
+          "id": 4,
+          "label": "REC 4",
+          "source": "",
+          "armed": false
+        }
       ]
     },
     {
@@ -195,10 +391,30 @@
       "midiFileId": 111,
       "endedAt": "2026-04-09 23:11",
       "recordings": [
-        { "id": 1, "label": "REC 1", "source": "", "armed": false },
-        { "id": 2, "label": "REC 2", "source": "", "armed": false },
-        { "id": 3, "label": "REC 3", "source": "", "armed": false },
-        { "id": 4, "label": "REC 4", "source": "", "armed": false }
+        {
+          "id": 1,
+          "label": "REC 1",
+          "source": "",
+          "armed": false
+        },
+        {
+          "id": 2,
+          "label": "REC 2",
+          "source": "",
+          "armed": false
+        },
+        {
+          "id": 3,
+          "label": "REC 3",
+          "source": "",
+          "armed": false
+        },
+        {
+          "id": 4,
+          "label": "REC 4",
+          "source": "",
+          "armed": false
+        }
       ]
     },
     {
@@ -215,10 +431,30 @@
       "midiFileId": 111,
       "endedAt": "2026-04-10 00:56",
       "recordings": [
-        { "id": 1, "label": "REC 1", "source": "", "armed": false },
-        { "id": 2, "label": "REC 2", "source": "", "armed": false },
-        { "id": 3, "label": "REC 3", "source": "", "armed": false },
-        { "id": 4, "label": "REC 4", "source": "", "armed": false }
+        {
+          "id": 1,
+          "label": "REC 1",
+          "source": "",
+          "armed": false
+        },
+        {
+          "id": 2,
+          "label": "REC 2",
+          "source": "",
+          "armed": false
+        },
+        {
+          "id": 3,
+          "label": "REC 3",
+          "source": "",
+          "armed": false
+        },
+        {
+          "id": 4,
+          "label": "REC 4",
+          "source": "",
+          "armed": false
+        }
       ]
     },
     {
@@ -228,17 +464,37 @@
       "sessionNumber": 4,
       "title": "Session 04",
       "date": "2026-04-10",
-      "status": "Active",
+      "status": "Closed",
       "host": "sameer",
       "type": "Repetitie",
       "location": "Amare",
       "midiFileId": 111,
-      "endedAt": null,
+      "endedAt": "2026-04-11 14:23",
       "recordings": [
-        { "id": 1, "label": "REC 1", "source": "", "armed": false },
-        { "id": 2, "label": "REC 2", "source": "", "armed": false },
-        { "id": 3, "label": "REC 3", "source": "", "armed": false },
-        { "id": 4, "label": "REC 4", "source": "", "armed": false }
+        {
+          "id": 1,
+          "label": "REC 1",
+          "source": "",
+          "armed": false
+        },
+        {
+          "id": 2,
+          "label": "REC 2",
+          "source": "",
+          "armed": false
+        },
+        {
+          "id": 3,
+          "label": "REC 3",
+          "source": "",
+          "armed": false
+        },
+        {
+          "id": 4,
+          "label": "REC 4",
+          "source": "",
+          "armed": false
+        }
       ]
     }
   ],
@@ -250,9 +506,21 @@
       "fromMeasure": 12,
       "toMeasure": 34,
       "entries": [
-        { "id": 1, "channel": "REC 1", "source": "Viool 1" },
-        { "id": 2, "channel": "REC 2", "source": "Viool 2" },
-        { "id": 3, "channel": "REC 3", "source": "Cello" }
+        {
+          "id": 1,
+          "channel": "REC 1",
+          "source": "Viool 1"
+        },
+        {
+          "id": 2,
+          "channel": "REC 2",
+          "source": "Viool 2"
+        },
+        {
+          "id": 3,
+          "channel": "REC 3",
+          "source": "Cello"
+        }
       ]
     },
     {
@@ -262,8 +530,16 @@
       "fromMeasure": 40,
       "toMeasure": 88,
       "entries": [
-        { "id": 1, "channel": "REC 1", "source": "Viool 1" },
-        { "id": 2, "channel": "REC 2", "source": "Viool 2" }
+        {
+          "id": 1,
+          "channel": "REC 1",
+          "source": "Viool 1"
+        },
+        {
+          "id": 2,
+          "channel": "REC 2",
+          "source": "Viool 2"
+        }
       ]
     },
     {
@@ -273,10 +549,26 @@
       "fromMeasure": 45,
       "toMeasure": 46,
       "entries": [
-        { "id": 1, "channel": "REC 1", "source": "XXX" },
-        { "id": 2, "channel": "REC 2", "source": "CCC" },
-        { "id": 3, "channel": "REC 3", "source": "GG" },
-        { "id": 4, "channel": "REC 4", "source": "D" }
+        {
+          "id": 1,
+          "channel": "REC 1",
+          "source": "XXX"
+        },
+        {
+          "id": 2,
+          "channel": "REC 2",
+          "source": "CCC"
+        },
+        {
+          "id": 3,
+          "channel": "REC 3",
+          "source": "GG"
+        },
+        {
+          "id": 4,
+          "channel": "REC 4",
+          "source": "D"
+        }
       ]
     },
     {
@@ -286,10 +578,26 @@
       "fromMeasure": 46,
       "toMeasure": 51,
       "entries": [
-        { "id": 1, "channel": "REC 1", "source": "XXX" },
-        { "id": 2, "channel": "REC 2", "source": "CCC" },
-        { "id": 3, "channel": "REC 3", "source": "GG" },
-        { "id": 4, "channel": "REC 4", "source": "D" }
+        {
+          "id": 1,
+          "channel": "REC 1",
+          "source": "XXX"
+        },
+        {
+          "id": 2,
+          "channel": "REC 2",
+          "source": "CCC"
+        },
+        {
+          "id": 3,
+          "channel": "REC 3",
+          "source": "GG"
+        },
+        {
+          "id": 4,
+          "channel": "REC 4",
+          "source": "D"
+        }
       ]
     },
     {
@@ -299,10 +607,26 @@
       "fromMeasure": 51,
       "toMeasure": 58,
       "entries": [
-        { "id": 1, "channel": "REC 1", "source": "XXX" },
-        { "id": 2, "channel": "REC 2", "source": "CCC" },
-        { "id": 3, "channel": "REC 3", "source": "GG" },
-        { "id": 4, "channel": "REC 4", "source": "D" }
+        {
+          "id": 1,
+          "channel": "REC 1",
+          "source": "XXX"
+        },
+        {
+          "id": 2,
+          "channel": "REC 2",
+          "source": "CCC"
+        },
+        {
+          "id": 3,
+          "channel": "REC 3",
+          "source": "GG"
+        },
+        {
+          "id": 4,
+          "channel": "REC 4",
+          "source": "D"
+        }
       ]
     },
     {
@@ -312,10 +636,26 @@
       "fromMeasure": 58,
       "toMeasure": 69,
       "entries": [
-        { "id": 1, "channel": "REC 1", "source": "XXX" },
-        { "id": 2, "channel": "REC 2", "source": "CCC" },
-        { "id": 3, "channel": "REC 3", "source": "GG" },
-        { "id": 4, "channel": "REC 4", "source": "D" }
+        {
+          "id": 1,
+          "channel": "REC 1",
+          "source": "XXX"
+        },
+        {
+          "id": 2,
+          "channel": "REC 2",
+          "source": "CCC"
+        },
+        {
+          "id": 3,
+          "channel": "REC 3",
+          "source": "GG"
+        },
+        {
+          "id": 4,
+          "channel": "REC 4",
+          "source": "D"
+        }
       ]
     },
     {
@@ -325,8 +665,16 @@
       "fromMeasure": 55,
       "toMeasure": 61,
       "entries": [
-        { "id": 1, "channel": "REC 1", "source": "Violin 2" },
-        { "id": 2, "channel": "REC 2", "source": "Bass 5" }
+        {
+          "id": 1,
+          "channel": "REC 1",
+          "source": "Violin 2"
+        },
+        {
+          "id": 2,
+          "channel": "REC 2",
+          "source": "Bass 5"
+        }
       ]
     },
     {
@@ -336,8 +684,16 @@
       "fromMeasure": 61,
       "toMeasure": 73,
       "entries": [
-        { "id": 1, "channel": "REC 1", "source": "Violin 2" },
-        { "id": 2, "channel": "REC 2", "source": "Bass 5" }
+        {
+          "id": 1,
+          "channel": "REC 1",
+          "source": "Violin 2"
+        },
+        {
+          "id": 2,
+          "channel": "REC 2",
+          "source": "Bass 5"
+        }
       ]
     },
     {
@@ -347,8 +703,16 @@
       "fromMeasure": 73,
       "toMeasure": 78,
       "entries": [
-        { "id": 1, "channel": "REC 1", "source": "Violin 2" },
-        { "id": 2, "channel": "REC 2", "source": "Bass 5" }
+        {
+          "id": 1,
+          "channel": "REC 1",
+          "source": "Violin 2"
+        },
+        {
+          "id": 2,
+          "channel": "REC 2",
+          "source": "Bass 5"
+        }
       ]
     },
     {
@@ -358,9 +722,21 @@
       "fromMeasure": 78,
       "toMeasure": 87,
       "entries": [
-        { "id": 1, "channel": "REC 1", "source": "Violin 2" },
-        { "id": 2, "channel": "REC 2", "source": "Bass 5" },
-        { "id": 3, "channel": "REC 3", "source": "Zang 1" }
+        {
+          "id": 1,
+          "channel": "REC 1",
+          "source": "Violin 2"
+        },
+        {
+          "id": 2,
+          "channel": "REC 2",
+          "source": "Bass 5"
+        },
+        {
+          "id": 3,
+          "channel": "REC 3",
+          "source": "Zang 1"
+        }
       ]
     },
     {
@@ -370,16 +746,59 @@
       "fromMeasure": 87,
       "toMeasure": 88,
       "entries": [
-        { "id": 1, "channel": "REC 1", "source": "Violin 2" },
-        { "id": 2, "channel": "REC 2", "source": "Bass 5" },
-        { "id": 3, "channel": "REC 3", "source": "Zang 1" }
+        {
+          "id": 1,
+          "channel": "REC 1",
+          "source": "Violin 2"
+        },
+        {
+          "id": 2,
+          "channel": "REC 2",
+          "source": "Bass 5"
+        },
+        {
+          "id": 3,
+          "channel": "REC 3",
+          "source": "Zang 1"
+        }
       ]
+    },
+    {
+      "sessionId": "i_MwFXQCez8",
+      "time": "16:22:54",
+      "fromMeasure": 48,
+      "toMeasure": 55,
+      "entries": [
+        {
+          "id": 1,
+          "channel": "REC 1",
+          "source": "dd"
+        },
+        {
+          "id": 2,
+          "channel": "REC 2",
+          "source": "ddd"
+        }
+      ],
+      "id": "KFRa8wuPsJc"
     }
   ],
   "users": [
-    { "id": "1", "username": "michel", "role": "admin" },
-    { "id": "2", "username": "sameer", "role": "monitor" },
-    { "id": "3", "username": "alex", "role": "monitor" }
+    {
+      "id": "1",
+      "username": "michel",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "username": "sameer",
+      "role": "monitor"
+    },
+    {
+      "id": "3",
+      "username": "alex",
+      "role": "monitor"
+    }
   ],
   "$schema": "./node_modules/json-server/schema.json"
 }

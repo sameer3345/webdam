@@ -30,7 +30,7 @@
         <h2 style="font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:#555;">
           Recording Inputs
         </h2>
-        <button style="font-size:12px;" @click="audioConfigOpen = !audioConfigOpen">Configure</button>
+        <button style="font-size:12px;" @click="openAudioConfig">Configure</button>
       </div>
       <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;">
         <div
@@ -70,6 +70,10 @@
             {{ dap.recordingEnabled
               ? 'Recording enabled — synced with DAP start/stop'
               : 'Recording disabled — DAP commands ignored' }}
+          </span>
+          <span v-if="dap.recordingEnabled && !session.recordings.some(r => r.armed)"
+            style="font-size:11px;color:#e0820a;">
+            ⚠ Geen kanalen gearmeerd — opname wordt niet opgeslagen
           </span>
         </div>
       </div>
@@ -196,7 +200,7 @@
     </div>
 
     <!-- Audio Configuration — uitklapbaar -->
-    <div style="border:2px solid #333;background:white;padding:20px;">
+    <div ref="audioConfigRef" style="border:2px solid #333;background:white;padding:20px;">
       <button
         style="width:100%;display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;border:none;background:none;padding:0;cursor:pointer;color:#555;"
         @click="audioConfigOpen = !audioConfigOpen"
@@ -264,6 +268,7 @@ const router = useRouter()
 const { sessions, loadSessions } = useSession()
 const { batches, loadBatches, addBatch } = useRecordingBatch()
 const { currentUser } = useUser()
+const audioConfigRef = ref(null)
 
 // ─── Session ──────────────────────────────────────────────────
 const session = computed(() =>
@@ -390,6 +395,13 @@ function updateSource(recId, value) {
   if (!session.value) return
   const rec = session.value.recordings.find(r => r.id === recId)
   if (rec) rec.source = value
+}
+
+function openAudioConfig() {
+  audioConfigOpen.value = true
+  setTimeout(() => {
+    audioConfigRef.value?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+  }, 50)
 }
 
 // ─── VU meters ────────────────────────────────────────────────
