@@ -14,8 +14,9 @@ describe('createVersionModel', () => {
     expect(version.versionNumber).toBe(1)
     expect(version.name).toBe('april revisie')
     expect(version.compositionId).toBe(1)
-    expect(version.midiFiles).toEqual([])
-    expect(version.timeline).toEqual([])
+    expect(version.midiFiles).toHaveLength(1)
+    expect(version.midiFiles[0].isMock).toBe(true)
+    expect(version.timeline).toHaveLength(7)
   })
 
   it('sets createdAt to todays date', () => {
