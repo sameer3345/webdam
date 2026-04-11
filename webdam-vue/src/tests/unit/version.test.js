@@ -3,13 +3,16 @@ import { createVersionModel } from '../../models/version.js'
 
 const validInput = {
   compositionId: 1,
-  label: 'v1.0'
+  name: 'april revisie',
+  existingVersions: []
 }
 
 describe('createVersionModel', () => {
   it('returns a valid version object', () => {
     const version = createVersionModel(validInput)
-    expect(version.label).toBe('v1.0')
+    expect(version.label).toBe('v1 — april revisie')
+    expect(version.versionNumber).toBe(1)
+    expect(version.name).toBe('april revisie')
     expect(version.compositionId).toBe(1)
     expect(version.midiFiles).toEqual([])
     expect(version.timeline).toEqual([])
@@ -19,6 +22,19 @@ describe('createVersionModel', () => {
     const version = createVersionModel(validInput)
     const today = new Date().toISOString().split('T')[0]
     expect(version.createdAt).toBe(today)
+  })
+
+  it('calculates version number based on existing versions', () => {
+    const input = {
+      ...validInput,
+      existingVersions: [
+        { versionNumber: 1 },
+        { versionNumber: 2 }
+      ]
+    }
+    const version = createVersionModel(input)
+    expect(version.versionNumber).toBe(3)
+    expect(version.label).toBe('v3 — april revisie')
   })
 
   it('casts compositionId to a number', () => {
@@ -31,8 +47,13 @@ describe('createVersionModel', () => {
     expect(() => createVersionModel(rest)).toThrow('compositionId is required')
   })
 
-  it('throws if label is missing', () => {
-    const { label, ...rest } = validInput
-    expect(() => createVersionModel(rest)).toThrow('label is required')
+  it('throws if name is missing', () => {
+    const { name, ...rest } = validInput
+    expect(() => createVersionModel(rest)).toThrow('name is required')
+  })
+
+  it('throws if existingVersions is not an array', () => {
+    expect(() => createVersionModel({ ...validInput, existingVersions: null }))
+      .toThrow('existingVersions must be an array')
   })
 })

@@ -17,6 +17,8 @@
     {
       "id": "11",
       "compositionId": 1,
+      "versionNumber": 3,
+      "name": "april revisie",
       "label": "v3 — april revisie",
       "createdAt": "2026-04-01",
       "midiFiles": [
@@ -65,6 +67,8 @@
     {
       "id": "12",
       "compositionId": 1,
+      "versionNumber": 2,
+      "name": "maart versie",
       "label": "v2 — maart versie",
       "createdAt": "2026-03-01",
       "midiFiles": [
@@ -108,6 +112,8 @@
     {
       "id": "21",
       "compositionId": 2,
+      "versionNumber": 1,
+      "name": "initieel",
       "label": "v1 — initieel",
       "createdAt": "2026-03-01",
       "midiFiles": [
@@ -139,6 +145,8 @@
     {
       "id": "31",
       "compositionId": 3,
+      "versionNumber": 1,
+      "name": "initieel",
       "label": "v1 — initieel",
       "createdAt": "2026-03-11",
       "midiFiles": [
@@ -165,11 +173,59 @@
     },
     {
       "compositionId": 1,
-      "label": "v4 - mei revisie",
+      "versionNumber": 4,
+      "name": "ddd",
+      "label": "v4 — ddd",
       "createdAt": "2026-04-10",
       "midiFiles": [],
       "timeline": [],
-      "id": "M2cRsHCfSXg"
+      "id": "DhUo4sMHNJ0"
+    },
+    {
+      "compositionId": 1,
+      "versionNumber": 5,
+      "name": "xxx",
+      "label": "v5 — xxx",
+      "createdAt": "2026-04-11",
+      "midiFiles": [
+        {
+          "id": 1775914845363,
+          "filename": "mock_v5_xxx.mid",
+          "uploadedAt": "2026-04-11",
+          "isMock": true
+        }
+      ],
+      "timeline": [
+        {
+          "measure": 1,
+          "label": "Intro"
+        },
+        {
+          "measure": 16,
+          "label": "A"
+        },
+        {
+          "measure": 40,
+          "label": "B"
+        },
+        {
+          "measure": 64,
+          "label": "C"
+        },
+        {
+          "measure": 88,
+          "label": "A'"
+        },
+        {
+          "measure": 108,
+          "label": "Outro"
+        },
+        {
+          "measure": 120,
+          "label": ""
+        }
+      ],
+      "id": "1oMaCMakgHE"
     }
   ],
   "sessions": [
@@ -177,6 +233,7 @@
       "id": "101",
       "versionId": 11,
       "compositionId": 1,
+      "sessionNumber": 1,
       "title": "Session 01",
       "date": "2026-03-19",
       "status": "Closed",
@@ -216,6 +273,7 @@
       "id": "102",
       "versionId": 12,
       "compositionId": 1,
+      "sessionNumber": 1,
       "title": "Session 01",
       "date": "2026-03-10",
       "status": "Closed",
@@ -255,6 +313,7 @@
       "id": "103",
       "versionId": 12,
       "compositionId": 1,
+      "sessionNumber": 2,
       "title": "Session 02",
       "date": "2026-02-28",
       "status": "Closed",
@@ -294,6 +353,7 @@
       "id": "201",
       "versionId": 21,
       "compositionId": 2,
+      "sessionNumber": 1,
       "title": "Session 01",
       "date": "2026-03-16",
       "status": "Active",
@@ -333,6 +393,7 @@
       "id": "301",
       "versionId": 31,
       "compositionId": 3,
+      "sessionNumber": 1,
       "title": "Session 01",
       "date": "2026-03-18",
       "status": "Closed",
@@ -372,12 +433,13 @@
       "id": "jL0zxuJxjBQ",
       "versionId": 11,
       "compositionId": 1,
+      "sessionNumber": 2,
       "title": "Session 02",
       "date": "2026-04-09",
       "status": "Closed",
       "host": "sameer",
       "type": "Repetitie",
-      "location": "hahaha",
+      "location": "Zaal A",
       "midiFileId": 111,
       "endedAt": "2026-04-09 23:11",
       "recordings": [
@@ -411,12 +473,13 @@
       "id": "o-VuzA30gZg",
       "versionId": 11,
       "compositionId": 1,
+      "sessionNumber": 3,
       "title": "Session 03",
       "date": "2026-04-10",
       "status": "Closed",
       "host": "sameer",
       "type": "Repetitie",
-      "location": "dd",
+      "location": "Zaal A",
       "midiFileId": 111,
       "endedAt": "2026-04-10 00:56",
       "recordings": [
@@ -450,6 +513,7 @@
       "id": "i_MwFXQCez8",
       "versionId": 11,
       "compositionId": 1,
+      "sessionNumber": 4,
       "title": "Session 04",
       "date": "2026-04-10",
       "status": "Active",
@@ -486,14 +550,15 @@
       ]
     },
     {
-      "versionId": "M2cRsHCfSXg",
+      "versionId": "DhUo4sMHNJ0",
       "compositionId": "1",
+      "sessionNumber": 1,
       "title": "Session 01",
       "date": "2026-04-10",
       "status": "Active",
       "host": "michel",
       "type": "Repetitie",
-      "location": "Amare",
+      "location": "amare",
       "midiFileId": null,
       "endedAt": null,
       "recordings": [
@@ -522,7 +587,7 @@
           "armed": false
         }
       ],
-      "id": "X5gO5B0Sabg"
+      "id": "AXw2HmiiRAc"
     }
   ],
   "recordingBatches": [
