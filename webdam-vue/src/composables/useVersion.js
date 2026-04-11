@@ -22,8 +22,13 @@ export function useVersion() {
     versions.value = await getVersionsByComposition(compositionId)
   }
 
-  async function addVersion({ compositionId, label }) {
-    const version = createVersionModel({ compositionId, label })
+  async function addVersion({ compositionId, name }) {
+    console.log('addVersion called with:', { compositionId, name })
+    const version = createVersionModel({
+      compositionId,
+      name,
+      existingVersions: versions.value
+    })
     await createVersion(version)
     await loadVersions(compositionId)
   }

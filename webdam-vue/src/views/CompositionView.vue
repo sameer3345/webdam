@@ -269,7 +269,7 @@
       <h3 style="font-weight:700;margin-bottom:20px;">New Version</h3>
       <label style="display:flex;flex-direction:column;gap:6px;margin-bottom:14px;font-size:13px;">
         Label
-        <input v-model="newVersionLabel" type="text" placeholder="bijv. v4 — mei revisie" style="padding:10px;border:2px solid #333;font-size:14px;" />
+        <input v-model="newVersionName" type="text" placeholder="bijv. april revisie" style="padding:10px;border:2px solid #333;font-size:14px;" />
       </label>
       <div style="display:flex;justify-content:flex-end;gap:10px;">
         <button @click="showVersionModal = false">Cancel</button>
@@ -378,7 +378,7 @@ const selectedVersion = computed(() =>
 )
 
 const sortedVersions = computed(() =>
-  [...versions.value].sort((a, b) => new Date(b.createdAt) - new Date(a.createdAt))
+  [...versions.value].sort((a, b) => b.versionNumber - a.versionNumber)
 )
 
 function sessionsForVersion(versionId) {
@@ -495,7 +495,7 @@ const timelineBlocks = computed(() => {
   return blocks
 })
 
-const timelineLegend = computed(() =>
+const timelineLegend = computed(() => 
   sessionsForVersion(selectedVersionId.value)
     .filter(s => s.status === 'Closed' && batchesForSession(s.id).length > 0)
     .map((session, si) => ({
@@ -508,16 +508,21 @@ const timelineLegend = computed(() =>
 
 // ─── New Version ──────────────────────────────────────────────
 const showVersionModal = ref(false)
-const newVersionLabel  = ref('')
+const newVersionName = ref('')
 
 async function handleCreateVersion() {
-  if (!newVersionLabel.value.trim()) { alert('Vul een label in.'); return }
+  console.log('name:', newVersionName.value)
+  if (!newVersionName.value.trim()) { alert('Vul een naam in.'); return }
   await addVersion({
     compositionId: route.params.id,
-    label: newVersionLabel.value.trim()
+    name: newVersionName.value.trim()
   })
-  newVersionLabel.value  = ''
+  newVersionName.value   = ''
   showVersionModal.value = false
+
+  if (sortedVersions.value.length > 0) {
+    await selectVersion(sortedVersions.value[0].id)
+  }
 }
 
 // ─── New Session ──────────────────────────────────────────────
