@@ -38,6 +38,19 @@
         Dit is een mock login — geen wachtwoord vereist
       </div>
 
+      <!-- Dev panel — alleen testfase -->
+      <div style="margin-top:40px;border-top:1px solid #eee;padding-top:24px;">
+        <div style="text-align:center;font-size:11px;color:#bbb;margin-bottom:12px;text-transform:uppercase;letter-spacing:0.08em;">
+          Dev tools
+        </div>
+        <button
+          style="width:100%;border:2px solid #e0820a;color:#e0820a;background:white;padding:10px;font-size:12px;cursor:pointer;"
+          @click="handleResetDb"
+        >
+          ⚠ Reset database naar seed staat
+        </button>
+      </div>
+
     </div>
   </div>
 </template>
@@ -56,4 +69,9 @@ function handleLogin(username) {
   switchUser(username)
   router.push('/')
 }
+
+function handleResetDb() {
+  alert('Run in terminal:\nnpm run reset-db\n\nHerstart daarna json-server.')
+}
+
 </script>
