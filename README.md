@@ -48,3 +48,32 @@ Klik op een gebruikersprofiel om in te loggen:
 - **michel** — admin
 - **sameer** — monitor
 - **alex** — monitor
+
+## Tests uitvoeren
+
+### Unit- en integratietests
+
+```bash
+cd webdam-vue
+npm run test:run
+```
+
+31 unit tests en 6 integratietests worden uitgevoerd via Vitest.
+
+### End-to-end tests
+
+Zorg dat zowel json-server als de Vue dev server draaien voordat je de e2e tests start.
+
+```bash
+# Terminal 1 — json-server (vanuit webdam-app/)
+npx json-server db.json --port 3001
+
+# Terminal 2 — Vue dev server (vanuit webdam-vue/)
+npm run dev
+
+# Terminal 3 — Playwright (vanuit e2e/)
+cd e2e
+npx playwright test --headed
+```
+
+2 end-to-end tests worden uitgevoerd via Playwright.
